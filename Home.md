@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/11555816/183308378-ba5bae4d-ee93-4148-b01a-63e13d935191.png)
 
 To run this, make a Blender keyboard shortcut and use the following command:
-* `wm.material_keyboard_shortcuts_toggle_alpha_value
+* `wm.material_keyboard_shortcuts_toggle_alpha_value`
 
 If you want to call this manually from Python, use the following command: 
 * `bpy.ops.wm.material_keyboard_shortcuts_toggle_alpha_value()`
